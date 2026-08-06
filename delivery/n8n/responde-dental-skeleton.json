@@ -1,0 +1,100 @@
+{
+  "name": "Responde Dental — skeleton (no prod)",
+  "meta": {
+    "templateCredsSetupCompleted": false,
+    "description": "Esqueleto educativo. Importar en n8n solo tras pago P1. Completar credentials y nodos LLM/Calendar."
+  },
+  "nodes": [
+    {
+      "parameters": {
+        "httpMethod": "POST",
+        "path": "responde-wa",
+        "responseMode": "onReceived",
+        "options": {}
+      },
+      "id": "webhook-wa",
+      "name": "Webhook WA",
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 2,
+      "position": [0, 0],
+      "webhookId": "responde-dental-replace"
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "string": [
+            {
+              "value1": "={{ $json.body?.entry?.[0]?.changes?.[0]?.value?.messages?.[0]?.text?.body || '' }}",
+              "operation": "regex",
+              "value2": "(?i)dolor|hinch|sangr|urgenc|golpe|trauma|no para"
+            }
+          ]
+        }
+      },
+      "id": "if-urgencia",
+      "name": "IF urgencia keywords",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 1,
+      "position": [280, 0]
+    },
+    {
+      "parameters": {
+        "values": {
+          "string": [
+            {
+              "name": "reply",
+              "value": "Siento el malestar. Con dolor fuerte o trauma conviene valoración prioritaria. Un humano de la clínica te contactará a la brevedad. Nombre y horario para llamarte:"
+            }
+          ]
+        }
+      },
+      "id": "set-urgencia",
+      "name": "Set reply urgencia",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 1,
+      "position": [520, -120]
+    },
+    {
+      "parameters": {
+        "values": {
+          "string": [
+            {
+              "name": "reply",
+              "value": "Hola, soy la asistente de {{CLINICA}}. ¿En qué te puedo ayudar? (agenda, horarios, ubicación o consulta general)"
+            }
+          ]
+        }
+      },
+      "id": "set-default",
+      "name": "Set reply default (reemplazar por LLM)",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 1,
+      "position": [520, 120]
+    },
+    {
+      "parameters": {
+        "content": "## TODO post-import\n1. Credencial WhatsApp Cloud API (send message)\n2. Nodo LLM con system de `11-playbook-prompts-dental.md`\n3. Data Store / Supabase sesión por wa_id\n4. Google Calendar create event\n5. Notify admin en handoff\n6. No activar en número real hasta evals P0 verdes",
+        "height": 320,
+        "width": 360
+      },
+      "id": "sticky-todo",
+      "name": "TODO",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [-40, 220]
+    }
+  ],
+  "connections": {
+    "Webhook WA": {
+      "main": [[{ "node": "IF urgencia keywords", "type": "main", "index": 0 }]]
+    },
+    "IF urgencia keywords": {
+      "main": [
+        [{ "node": "Set reply urgencia", "type": "main", "index": 0 }],
+        [{ "node": "Set reply default (reemplazar por LLM)", "type": "main", "index": 0 }]
+      ]
+    }
+  },
+  "settings": { "executionOrder": "v1" },
+  "active": false
+}

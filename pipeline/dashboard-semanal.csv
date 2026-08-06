@@ -1,0 +1,2 @@
+semana_inicio,clinica,msgs_entrantes,msgs_bot,handoffs,precitas,citas_confirmadas,no_shows,urgencias,opt_outs,minutos_ajuste,notas,accion_semana
+EJEMPLO,EJEMPLO - borrar en el go-live,120,95,12,18,11,3,4,0,45,Soft launch solo fuera de horario,Subir a 100% el fin de semana

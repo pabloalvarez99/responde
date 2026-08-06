@@ -1,0 +1,5 @@
+tipo,semana_inicio,version_msg,canal,contactados,respondieron,llamadas_agendadas,llamadas_hechas,dolor_alto_4o5,ofertas_diagnostico,pagos,notas
+benchmark,,,,-,20-35% de contactados,40-50% de los que responden,80% de las agendadas,20-30% de las hechas,todos los de dolor alto,20-40% de las ofertas,"Umbrales de 01-revision-plan.md H1. Si un paso queda bajo su rango, el remedio es de ESE paso: mensaje/lista si falla respuesta; propuesta de reunion si falla agendamiento; oferta/precio si falla el pago."
+benchmark,,,,max 30 por version,>=15% o reescribir,,,,,,"Presupuesto de quema D-008: ninguna version de mensaje pasa de 30 destinatarios sin medir."
+real,2026-08-10,v1-dolor-noche,wa-frio,0,0,0,0,0,0,0,EJEMPLO - borrar al cargar el primer batch real
+real,2026-08-10,v1-referido,referido,0,0,0,0,0,0,0,EJEMPLO - borrar al cargar el primer batch real

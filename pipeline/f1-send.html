@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>F1 Send — Responde Dental</title>
+  <style>
+    :root { font-family: system-ui, sans-serif; color: #0f172a; background: #f8fafc; }
+    body { max-width: 560px; margin: 0 auto; padding: 1rem 1rem 4rem; }
+    h1 { font-size: 1.25rem; margin: 0 0 .25rem; }
+    .sub { color: #64748b; font-size: .875rem; margin-bottom: 1rem; }
+    .card {
+      background: #fff; border: 1px solid #e2e8f0; border-radius: 12px;
+      padding: .85rem 1rem; margin-bottom: .65rem; display: flex; gap: .75rem; align-items: flex-start;
+    }
+    .card.done { opacity: .55; background: #f1f5f9; }
+    .card h2 { font-size: .95rem; margin: 0 0 .2rem; }
+    .card p { margin: 0; font-size: .8rem; color: #64748b; }
+    .actions { margin-left: auto; display: flex; flex-direction: column; gap: .35rem; flex-shrink: 0; }
+    a.btn, button.btn {
+      display: inline-block; text-align: center; text-decoration: none; border: 0; cursor: pointer;
+      background: #0ea5e9; color: #fff; font-weight: 600; font-size: .8rem;
+      padding: .45rem .7rem; border-radius: 8px;
+    }
+    a.btn.secondary { background: #e2e8f0; color: #0f172a; }
+    button.btn.ok { background: #16a34a; }
+    button.btn.undo { background: #94a3b8; }
+    .stats { background: #0f172a; color: #fff; border-radius: 12px; padding: .75rem 1rem; margin-bottom: 1rem; font-size: .9rem; }
+    .warn { background: #fff7ed; border: 1px solid #fed7aa; border-radius: 10px; padding: .75rem; font-size: .8rem; margin-bottom: 1rem; }
+    code { font-size: .75rem; background: #f1f5f9; padding: .1rem .3rem; border-radius: 4px; }
+    .footer { margin-top: 1.5rem; font-size: .75rem; color: #94a3b8; }
+  </style>
+</head>
+<body>
+  <h1>F1 — Enviar 10 msgs</h1>
+  <p class="sub">Responde Dental · Coquimbo / La Serena · Desde <strong>tu</strong> WhatsApp</p>
+
+  <div class="stats" id="stats">0 / 10 enviados</div>
+
+  <div class="warn">
+    <strong>Antes:</strong> abre WhatsApp Web o el celular con la sesión tuya (+56 9 9364 9604).<br />
+    Cada “Abrir WA” pega el texto de investigación (no pitch).<br />
+    Tras enviar: toca <strong>Marcar enviado</strong> (queda guardado en este navegador).
+  </div>
+
+  <div id="list"></div>
+
+  <div class="footer">
+    Landing: <a href="https://responde-dental.pages.dev">responde-dental.pages.dev</a><br />
+    Guion 15 min: <code>03-outreach.md</code> · Playbook demo: <code>11-playbook-prompts-dental.md</code><br />
+    Después: actualiza <code>04-prospectos.csv</code> → estado=contactado
+  </div>
+
+  <script>
+    const KEY = 'responde-f1-sent-v1';
+    const items = [
+      { id: '1', n: '1 · Red personal', detail: 'Completa el número tú', wa: null, note: 'Warm — hazlo primero' },
+      { id: '2', n: '2 · Red / referido Serena', detail: 'Completa el número tú', wa: null, note: 'Warm' },
+      { id: '3', n: '3 · CIO Dental', detail: '+56 9 5415 1843 · 2 sedes', wa: '56954151843',
+        text: 'Hola, soy Pablo. No busco hora de paciente: estoy investigando cómo las clínicas dentales de Coquimbo y La Serena manejan WhatsApp fuera de horario (leads de noche).\n\n¿Hay alguien de administración o el doctor/a a cargo con quien pueda hablar 12–15 min esta semana? Gracias.' },
+      { id: '4', n: '4 · Vitalité (Peñuelas)', detail: '+56 9 5645 8459 · Dra. Monardes', wa: '56956458459',
+        text: 'Hola, soy Pablo. No busco hora de paciente: estoy investigando cómo las clínicas dentales de Coquimbo manejan WhatsApp fuera de horario.\n\n¿Hay alguien de administración o dirección clínica (Dra. Monardes u otro) con quien pueda hablar 12–15 min esta semana? Gracias.' },
+      { id: '5', n: '5 · Sindempart', detail: '+56 9 7256 6578', wa: '56972566578',
+        text: 'Hola, soy Pablo. No busco hora de paciente: estoy investigando cómo las clínicas dentales de Coquimbo manejan WhatsApp fuera de horario (leads de noche).\n\n¿Me pueden conectar con administración o el doctor/a a cargo 12–15 min esta semana? Gracias.' },
+      { id: '6', n: '6 · Estética Oral', detail: '+56 9 3459 2215', wa: '56934592215',
+        text: 'Hola, soy Pablo. No busco hora de paciente: estoy investigando cómo las clínicas dentales de Coquimbo manejan WhatsApp fuera de horario.\n\n¿Hay alguien de administración o el doctor/a a cargo con quien pueda hablar 12–15 min? Gracias.' },
+      { id: '7', n: '7 · Innova Clinic (La Herradura)', detail: '+56 9 3116 1257', wa: '56931161257',
+        text: 'Hola, soy Pablo. No busco hora de paciente: estoy investigando cómo clínicas de Coquimbo manejan WhatsApp fuera de horario.\n\n¿Me pueden conectar con administración o el equipo a cargo 12–15 min esta semana? Gracias.' },
+      { id: '8', n: '8 · HadaDent', detail: '+56 9 9107 3044', wa: '56991073044',
+        text: 'Hola, soy Pablo. Vi que tienen clínica dental en La Serena. No busco hora: estoy investigando cómo manejan WhatsApp fuera de horario con pacientes nuevos.\n\n¿Podemos hablar 12–15 min esta semana? Gracias.' },
+      { id: '9', n: '9 · Huanhualí 303', detail: '+56 9 7135 6882', wa: '56971356882',
+        text: 'Hola, soy Pablo. No busco hora de paciente: estoy investigando cómo las clínicas dentales de La Serena manejan WhatsApp fuera de horario.\n\n¿Hay alguien de administración o el doctor/a a cargo con quien pueda hablar 12–15 min? Gracias.' },
+      { id: '10', n: '10 · Maps wild card', detail: '1–3 sillones Coquimbo/Serena', wa: null, note: 'Elige en Maps y pega el template de 10-mensajes-listos.md' },
+    ];
+
+    function load() {
+      try { return JSON.parse(localStorage.getItem(KEY) || '{}'); } catch { return {}; }
+    }
+    function save(s) { localStorage.setItem(KEY, JSON.stringify(s)); }
+
+    function link(wa, text) {
+      return 'https://wa.me/' + wa + '?text=' + encodeURIComponent(text);
+    }
+
+    function render() {
+      const sent = load();
+      const n = Object.values(sent).filter(Boolean).length;
+      document.getElementById('stats').textContent = n + ' / 10 enviados' + (n >= 10 ? ' · F1 batch OK — actualiza CSV' : '');
+      const root = document.getElementById('list');
+      root.innerHTML = '';
+      items.forEach((it) => {
+        const done = !!sent[it.id];
+        const card = document.createElement('div');
+        card.className = 'card' + (done ? ' done' : '');
+        card.innerHTML = '<div><h2></h2><p class="d"></p><p class="note"></p></div><div class="actions"></div>';
+        card.querySelector('h2').textContent = it.n;
+        card.querySelector('.d').textContent = it.detail;
+        card.querySelector('.note').textContent = it.note || '';
+        const act = card.querySelector('.actions');
+        if (it.wa) {
+          const a = document.createElement('a');
+          a.className = 'btn';
+          a.href = link(it.wa, it.text);
+          a.target = '_blank';
+          a.rel = 'noopener';
+          a.textContent = 'Abrir WA';
+          act.appendChild(a);
+        } else {
+          const a = document.createElement('a');
+          a.className = 'btn secondary';
+          a.href = '10-mensajes-listos.md';
+          a.textContent = 'Ver template';
+          act.appendChild(a);
+        }
+        const b = document.createElement('button');
+        b.type = 'button';
+        b.className = 'btn ' + (done ? 'undo' : 'ok');
+        b.textContent = done ? 'Desmarcar' : 'Marcar enviado';
+        b.onclick = () => {
+          const s = load();
+          if (s[it.id]) delete s[it.id]; else s[it.id] = new Date().toISOString();
+          save(s);
+          render();
+        };
+        act.appendChild(b);
+        root.appendChild(card);
+      });
+    }
+    render();
+  </script>
+</body>
+</html>

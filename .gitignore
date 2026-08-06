@@ -1,0 +1,36 @@
+# Nada sensible entra a git. Ver CLAUDE.md Regla 1.
+
+# Datos de pago, comprobantes, accesos, carpetas de cliente
+local/
+clientes/
+comprobantes/
+*-pago-local.md
+accesos.md
+
+# Credenciales y entorno
+.env
+.env.*
+*.key
+*.pem
+*.p12
+credentials*.json
+secrets*.json
+
+# Exports de conversaciones y cualquier dato de paciente
+exports/
+*-chat-export.txt
+*-export.csv
+
+# Build / tooling
+.wrangler/
+node_modules/
+dist/
+.venv/
+__pycache__/
+
+# SO / editor
+Thumbs.db
+desktop.ini
+.DS_Store
+.vscode/
+.idea/
