@@ -1,4 +1,4 @@
-# Calculadora ROI — diagnóstico / bot (mental + hoja)
+# Calculadora ROI - diagnóstico / bot (mental + hoja)
 
 Usar en entrevista o en el informe § valor en juego.
 

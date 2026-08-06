@@ -1,22 +1,22 @@
-# 10 mensajes listos — Coquimbo / La Serena
+# 10 mensajes listos - Coquimbo / La Serena
 
 **Tu WA:** +56 9 9364 9604  
 **Landing:** https://responde-dental.pages.dev  
 
-Envía desde **tu** WhatsApp (no desde un bot). Orden sugerido. Tras cada envío: marca en `04-prospectos.csv` → `estado=contactado`, `fecha_contacto=hoy`.
+Envía desde **tu** WhatsApp (no desde un bot). Orden sugerido. Tras cada envío: marca en `pipeline/prospectos.csv` → `estado=contactado`, `fecha_contacto=hoy`.
 
 > Estos números son en su mayoría **líneas de pacientes**. Pide hablar con admin o dueño/a. Si te atienden como paciente, aclara en 1 línea: “no busco hora; es un tema de gestión de la clínica”.
 
 ---
 
-## 1–2 · Red personal (hazlos primero)
+## 1-2 · Red personal (hazlos primero)
 
 Completa tú el número. Mismo texto:
 
 ```
 Hola [Nombre], ¿cómo estás? Te escribo porque estoy armando algo con clínicas dentales de Coquimbo/La Serena: cómo no perder pacientes por WhatsApp de noche.
 
-¿Me regalas 12–15 min esta semana? Solo quiero entender cómo lo manejan ustedes — no es una venta en esa llamada.
+¿Me regalas 12-15 min esta semana? Solo quiero entender cómo lo manejan ustedes - no es una venta en esa llamada.
 Si conoces a otro dueño de clínica en la zona, también me sirve un intro.
 ```
 
@@ -38,7 +38,7 @@ Si conoces a otro dueño de clínica en la zona, también me sirve un intro.
 ```
 Hola, soy Pablo. No busco hora de paciente: estoy investigando cómo las clínicas dentales de Coquimbo y La Serena manejan WhatsApp fuera de horario (leads de noche).
 
-¿Hay alguien de administración o el doctor/a a cargo con quien pueda hablar 12–15 min esta semana? Gracias.
+¿Hay alguien de administración o el doctor/a a cargo con quien pueda hablar 12-15 min esta semana? Gracias.
 ```
 
 Enviado: ☐  
@@ -56,7 +56,7 @@ Enviado: ☐
 ```
 Hola, soy Pablo. No busco hora de paciente: estoy investigando cómo las clínicas dentales de Coquimbo manejan WhatsApp fuera de horario.
 
-¿Hay alguien de administración o dirección clínica (Dra. Monardes u otro) con quien pueda hablar 12–15 min esta semana? Gracias.
+¿Hay alguien de administración o dirección clínica (Dra. Monardes u otro) con quien pueda hablar 12-15 min esta semana? Gracias.
 ```
 
 Enviado: ☐  
@@ -73,7 +73,7 @@ Enviado: ☐
 ```
 Hola, soy Pablo. No busco hora de paciente: estoy investigando cómo las clínicas dentales de Coquimbo manejan WhatsApp fuera de horario (leads de noche).
 
-¿Me pueden conectar con administración o el doctor/a a cargo 12–15 min esta semana? Gracias.
+¿Me pueden conectar con administración o el doctor/a a cargo 12-15 min esta semana? Gracias.
 ```
 
 Enviado: ☐  
@@ -89,7 +89,7 @@ Enviado: ☐
 ```
 Hola, soy Pablo. No busco hora de paciente: estoy investigando cómo las clínicas dentales de Coquimbo manejan WhatsApp fuera de horario.
 
-¿Hay alguien de administración o el doctor/a a cargo con quien pueda hablar 12–15 min? Gracias.
+¿Hay alguien de administración o el doctor/a a cargo con quien pueda hablar 12-15 min? Gracias.
 ```
 
 Enviado: ☐  
@@ -106,7 +106,7 @@ Enviado: ☐
 ```
 Hola, soy Pablo. No busco hora de paciente: estoy investigando cómo clínicas de Coquimbo manejan WhatsApp fuera de horario.
 
-¿Me pueden conectar con administración o el equipo a cargo 12–15 min esta semana? Gracias.
+¿Me pueden conectar con administración o el equipo a cargo 12-15 min esta semana? Gracias.
 ```
 
 Enviado: ☐  
@@ -121,7 +121,7 @@ Enviado: ☐
 ```
 Hola, soy Pablo. Vi que tienen clínica dental en La Serena. No busco hora: estoy investigando cómo manejan WhatsApp fuera de horario con pacientes nuevos.
 
-¿Podemos hablar 12–15 min esta semana? Gracias.
+¿Podemos hablar 12-15 min esta semana? Gracias.
 ```
 
 Enviado: ☐  
@@ -137,7 +137,7 @@ Enviado: ☐
 ```
 Hola, soy Pablo. No busco hora de paciente: estoy investigando cómo las clínicas dentales de La Serena manejan WhatsApp fuera de horario.
 
-¿Hay alguien de administración o el doctor/a a cargo con quien pueda hablar 12–15 min? Gracias.
+¿Hay alguien de administración o el doctor/a a cargo con quien pueda hablar 12-15 min? Gracias.
 ```
 
 Enviado: ☐  
@@ -147,12 +147,12 @@ Enviado: ☐
 ## 10 · Maps wild card (tú eliges)
 
 Abre Maps → `dentista Coquimbo` o `clínica dental La Serena`  
-Elige un consultorio **1–3 sillones** (no cadena) con teléfono y pega:
+Elige un consultorio **1-3 sillones** (no cadena) con teléfono y pega:
 
 ```
 Hola, soy Pablo. No busco hora de paciente: estoy investigando cómo las clínicas dentales de [Coquimbo/La Serena] manejan WhatsApp fuera de horario (leads de noche).
 
-¿Hay alguien de administración o el doctor/a a cargo con quien pueda hablar 12–15 min esta semana? Gracias.
+¿Hay alguien de administración o el doctor/a a cargo con quien pueda hablar 12-15 min esta semana? Gracias.
 ```
 
 Nombre clínica: _____________  WA: _____________  Enviado: ☐  
@@ -170,7 +170,7 @@ Landing: https://responde-dental.pages.dev
 
 ## Si agendan los 15 min
 
-Usa guion de `03-outreach.md`.  
+Usa guion de `comercial/outreach.md`.  
 Slots que ofreces (rellena):
 
 - Opción A: _____________  

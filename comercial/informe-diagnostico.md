@@ -1,4 +1,4 @@
-# Informe de diagnóstico express — Responde
+# Informe de diagnóstico express - Responde
 
 **Clínica:** _[nombre]_  
 **Comuna:** _[comuna]_  
@@ -15,9 +15,9 @@
 - **Situación actual:** …
 - **Fuga estimada:** ~_N_ oportunidades/semana fuera de horario o sin respuesta oportuna
 - **Valor en juego:** si 1 de cada 4 fugas se convierte y el ticket de entrada es $_X_, hay ~$_Y_/mes en juego  
-  _(Método: `24-calc-roi.md` — mostrar rangos, no un solo número heroico.)_
+  _(Método: `comercial/calc-roi.md` - mostrar rangos, no un solo número heroico.)_
 - **Recomendación:** Paquete 1 (Bot agenda WhatsApp) / Paquete 2 / Bundle / no-go
-- **Inversión propuesta:** setup $… + $…/mes · SOW: `26-p1-sow.md`
+- **Inversión propuesta:** setup $… + $…/mes · SOW: `comercial/sow-p1-bot.md`
 
 ---
 
@@ -43,7 +43,7 @@ Paciente escribe → [¿quién?] → [¿cuándo?] → agenda / se pierde / hando
 
 ## 3. Muestreo
 
-- **Fuente:** export chat / revisión compartida pantalla / log de 7–14 días (anonimizado)
+- **Fuente:** export chat / revisión compartida pantalla / log de 7-14 días (anonimizado)
 - **N mensajes revisados:** _
 - **Criterio de “fuga”:** sin respuesta útil en &gt;X min en horario, o sin respuesta hasta el día siguiente fuera de horario, o paciente que dice “ya agendé en otro lado”
 
@@ -62,13 +62,13 @@ Paciente escribe → [¿quién?] → [¿cuándo?] → agenda / se pierde / hando
 
 ## 4. Oportunidades priorizadas
 
-### O1 — _título_ (impacto alto / esfuerzo bajo)
+### O1 - _título_ (impacto alto / esfuerzo bajo)
 - Qué automatizar:
 - Métrica de éxito:
 - Estimación citas o horas recuperadas:
 
-### O2 — …
-### O3 — …
+### O2 - …
+### O3 - …
 
 ---
 
@@ -85,7 +85,7 @@ Paciente escribe → [¿quién?] → [¿cuándo?] → agenda / se pierde / hando
 **Precio:**  
 - Setup: $990.000 (menos $99.000 diagnóstico = **$891.000**)  
 - Retainer: $199.000/mes  
-- Plazo: 10–15 días hábiles post-accesos  
+- Plazo: 10-15 días hábiles post-accesos  
 - Métrica acordada semana 4: _[ej. 100% respuesta &lt;1 min; ≥N citas/mes vía bot]_
 
 ---
@@ -109,6 +109,6 @@ Paciente escribe → [¿quién?] → [¿cuándo?] → agenda / se pierde / hando
 
 ---
 
-## Anexo — Notas crudas de entrevista
+## Anexo - Notas crudas de entrevista
 
 _(pegar bullets del CSV / call)_

@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>F1 Send — Responde Dental</title>
+  <title>F1 Send - Responde Dental</title>
   <style>
     :root { font-family: system-ui, sans-serif; color: #0f172a; background: #f8fafc; }
     body { max-width: 560px; margin: 0 auto; padding: 1rem 1rem 4rem; }
@@ -32,7 +32,7 @@
   </style>
 </head>
 <body>
-  <h1>F1 — Enviar 10 msgs</h1>
+  <h1>F1 - Enviar 10 msgs</h1>
   <p class="sub">Responde Dental · Coquimbo / La Serena · Desde <strong>tu</strong> WhatsApp</p>
 
   <div class="stats" id="stats">0 / 10 enviados</div>
@@ -47,30 +47,30 @@
 
   <div class="footer">
     Landing: <a href="https://responde-dental.pages.dev">responde-dental.pages.dev</a><br />
-    Guion 15 min: <code>03-outreach.md</code> · Playbook demo: <code>11-playbook-prompts-dental.md</code><br />
-    Después: actualiza <code>04-prospectos.csv</code> → estado=contactado
+    Guion 15 min: <code>comercial/outreach.md</code> · Playbook demo: <code>delivery/playbook-prompts.md</code><br />
+    Después: actualiza <code>pipeline/prospectos.csv</code> → estado=contactado y carga la fila en <code>pipeline/funnel.csv</code>
   </div>
 
   <script>
     const KEY = 'responde-f1-sent-v1';
     const items = [
-      { id: '1', n: '1 · Red personal', detail: 'Completa el número tú', wa: null, note: 'Warm — hazlo primero' },
+      { id: '1', n: '1 · Red personal', detail: 'Completa el número tú', wa: null, note: 'Warm - hazlo primero' },
       { id: '2', n: '2 · Red / referido Serena', detail: 'Completa el número tú', wa: null, note: 'Warm' },
       { id: '3', n: '3 · CIO Dental', detail: '+56 9 5415 1843 · 2 sedes', wa: '56954151843',
-        text: 'Hola, soy Pablo. No busco hora de paciente: estoy investigando cómo las clínicas dentales de Coquimbo y La Serena manejan WhatsApp fuera de horario (leads de noche).\n\n¿Hay alguien de administración o el doctor/a a cargo con quien pueda hablar 12–15 min esta semana? Gracias.' },
+        text: 'Hola, soy Pablo. No busco hora de paciente: estoy investigando cómo las clínicas dentales de Coquimbo y La Serena manejan WhatsApp fuera de horario (leads de noche).\n\n¿Hay alguien de administración o el doctor/a a cargo con quien pueda hablar 12-15 min esta semana? Gracias.' },
       { id: '4', n: '4 · Vitalité (Peñuelas)', detail: '+56 9 5645 8459 · Dra. Monardes', wa: '56956458459',
-        text: 'Hola, soy Pablo. No busco hora de paciente: estoy investigando cómo las clínicas dentales de Coquimbo manejan WhatsApp fuera de horario.\n\n¿Hay alguien de administración o dirección clínica (Dra. Monardes u otro) con quien pueda hablar 12–15 min esta semana? Gracias.' },
+        text: 'Hola, soy Pablo. No busco hora de paciente: estoy investigando cómo las clínicas dentales de Coquimbo manejan WhatsApp fuera de horario.\n\n¿Hay alguien de administración o dirección clínica (Dra. Monardes u otro) con quien pueda hablar 12-15 min esta semana? Gracias.' },
       { id: '5', n: '5 · Sindempart', detail: '+56 9 7256 6578', wa: '56972566578',
-        text: 'Hola, soy Pablo. No busco hora de paciente: estoy investigando cómo las clínicas dentales de Coquimbo manejan WhatsApp fuera de horario (leads de noche).\n\n¿Me pueden conectar con administración o el doctor/a a cargo 12–15 min esta semana? Gracias.' },
+        text: 'Hola, soy Pablo. No busco hora de paciente: estoy investigando cómo las clínicas dentales de Coquimbo manejan WhatsApp fuera de horario (leads de noche).\n\n¿Me pueden conectar con administración o el doctor/a a cargo 12-15 min esta semana? Gracias.' },
       { id: '6', n: '6 · Estética Oral', detail: '+56 9 3459 2215', wa: '56934592215',
-        text: 'Hola, soy Pablo. No busco hora de paciente: estoy investigando cómo las clínicas dentales de Coquimbo manejan WhatsApp fuera de horario.\n\n¿Hay alguien de administración o el doctor/a a cargo con quien pueda hablar 12–15 min? Gracias.' },
+        text: 'Hola, soy Pablo. No busco hora de paciente: estoy investigando cómo las clínicas dentales de Coquimbo manejan WhatsApp fuera de horario.\n\n¿Hay alguien de administración o el doctor/a a cargo con quien pueda hablar 12-15 min? Gracias.' },
       { id: '7', n: '7 · Innova Clinic (La Herradura)', detail: '+56 9 3116 1257', wa: '56931161257',
-        text: 'Hola, soy Pablo. No busco hora de paciente: estoy investigando cómo clínicas de Coquimbo manejan WhatsApp fuera de horario.\n\n¿Me pueden conectar con administración o el equipo a cargo 12–15 min esta semana? Gracias.' },
+        text: 'Hola, soy Pablo. No busco hora de paciente: estoy investigando cómo clínicas de Coquimbo manejan WhatsApp fuera de horario.\n\n¿Me pueden conectar con administración o el equipo a cargo 12-15 min esta semana? Gracias.' },
       { id: '8', n: '8 · HadaDent', detail: '+56 9 9107 3044', wa: '56991073044',
-        text: 'Hola, soy Pablo. Vi que tienen clínica dental en La Serena. No busco hora: estoy investigando cómo manejan WhatsApp fuera de horario con pacientes nuevos.\n\n¿Podemos hablar 12–15 min esta semana? Gracias.' },
+        text: 'Hola, soy Pablo. Vi que tienen clínica dental en La Serena. No busco hora: estoy investigando cómo manejan WhatsApp fuera de horario con pacientes nuevos.\n\n¿Podemos hablar 12-15 min esta semana? Gracias.' },
       { id: '9', n: '9 · Huanhualí 303', detail: '+56 9 7135 6882', wa: '56971356882',
-        text: 'Hola, soy Pablo. No busco hora de paciente: estoy investigando cómo las clínicas dentales de La Serena manejan WhatsApp fuera de horario.\n\n¿Hay alguien de administración o el doctor/a a cargo con quien pueda hablar 12–15 min? Gracias.' },
-      { id: '10', n: '10 · Maps wild card', detail: '1–3 sillones Coquimbo/Serena', wa: null, note: 'Elige en Maps y pega el template de 10-mensajes-listos.md' },
+        text: 'Hola, soy Pablo. No busco hora de paciente: estoy investigando cómo las clínicas dentales de La Serena manejan WhatsApp fuera de horario.\n\n¿Hay alguien de administración o el doctor/a a cargo con quien pueda hablar 12-15 min? Gracias.' },
+      { id: '10', n: '10 · Maps wild card', detail: '1-3 sillones Coquimbo/Serena', wa: null, note: 'Elige en Maps y pega el template de mensajes-listos.md' },
     ];
 
     function load() {
@@ -85,7 +85,7 @@
     function render() {
       const sent = load();
       const n = Object.values(sent).filter(Boolean).length;
-      document.getElementById('stats').textContent = n + ' / 10 enviados' + (n >= 10 ? ' · F1 batch OK — actualiza CSV' : '');
+      document.getElementById('stats').textContent = n + ' / 10 enviados' + (n >= 10 ? ' · F1 batch OK - actualiza CSV' : '');
       const root = document.getElementById('list');
       root.innerHTML = '';
       items.forEach((it) => {
@@ -108,7 +108,7 @@
         } else {
           const a = document.createElement('a');
           a.className = 'btn secondary';
-          a.href = '10-mensajes-listos.md';
+          a.href = 'mensajes-listos.md';
           a.textContent = 'Ver template';
           act.appendChild(a);
         }

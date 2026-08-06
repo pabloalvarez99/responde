@@ -39,7 +39,7 @@ El plan se protege explícitamente del error clásico ("Prohibido 30d: construir
 
 Este es el hallazgo más duro porque es aritmética, no opinión.
 
-`03-outreach.md` declara el embudo objetivo: **50 contactados → 15 conversaciones → 5 con dolor fuerte → 3 diagnósticos pagados**. Eso implica 30% contacto→conversación y 60% dolor→pago.
+`comercial/outreach.md` declara el embudo objetivo: **50 contactados → 15 conversaciones → 5 con dolor fuerte → 3 diagnósticos pagados**. Eso implica 30% contacto→conversación y 60% dolor→pago.
 
 El 30% de respuesta a WhatsApp con un mensaje de investigación (no pitch) es alcanzable en Chile: WhatsApp convierte mucho mejor que el correo frío. El problema está aguas abajo. Un desconocido, sin caso de éxito, sin marca y sin demo, pidiendo **$99.000 por adelantado** a una clínica pyme: 60% de cierre no es optimista, es fantasía.
 

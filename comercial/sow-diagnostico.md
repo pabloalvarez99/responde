@@ -1,4 +1,4 @@
-# SOW — Diagnóstico express ($99.000)
+# SOW - Diagnóstico express ($99.000)
 
 Copiar a mail/WA o PDF. Completar campos `[ ]`.  
 No es contrato notarial; es alcance comercial claro.
@@ -23,17 +23,17 @@ Diagnóstico express del flujo de atención por WhatsApp de la clínica, con est
 ## Plazo
 
 - Kickoff: dentro de 3 días hábiles post-pago y acceso acordado  
-- Entrega informe: **5–7 días hábiles** post-kickoff  
+- Entrega informe: **5-7 días hábiles** post-kickoff  
 - Devolución: **30 minutos** por videollamada o presencial
 
 ## Incluye
 
 1. Mapa del flujo actual de WhatsApp (roles, horarios, herramientas)  
-2. Muestreo de 7–14 días de conversaciones **anonimizadas** o revisión asistida  
+2. Muestreo de 7-14 días de conversaciones **anonimizadas** o revisión asistida  
 3. Estimación de fugas y valor en juego (rango, no auditoría financiera)  
 4. 3 oportunidades priorizadas  
 5. Propuesta de automatización con alcance y precio fijo (P1/P2/bundle)  
-6. Informe escrito (plantilla `06-informe-diagnostico-template.md`)
+6. Informe escrito (plantilla `comercial/informe-diagnostico.md`)
 
 ## No incluye
 
@@ -74,7 +74,7 @@ Al pagar el monto y/o responder “acepto el diagnóstico Responde según SOW [f
 ```
 Perfecto. Dejo el alcance del diagnóstico express ($99.000):
 
-• 5–7 días hábiles + informe + 30 min de devolución
+• 5-7 días hábiles + informe + 30 min de devolución
 • Mapa de WhatsApp, fugas estimadas y propuesta de bot con precio fijo
 • Se descuenta del setup si avanzamos en 30 días
 • Confidencial: no publicamos nada sin su OK; no pedimos fichas clínicas

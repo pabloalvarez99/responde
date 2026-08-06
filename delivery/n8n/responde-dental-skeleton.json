@@ -1,5 +1,5 @@
 {
-  "name": "Responde Dental — skeleton (no prod)",
+  "name": "Responde Dental - skeleton (no prod)",
   "meta": {
     "templateCredsSetupCompleted": false,
     "description": "Esqueleto educativo. Importar en n8n solo tras pago P1. Completar credentials y nodos LLM/Calendar."
@@ -73,7 +73,7 @@
     },
     {
       "parameters": {
-        "content": "## TODO post-import\n1. Credencial WhatsApp Cloud API (send message)\n2. Nodo LLM con system de `11-playbook-prompts-dental.md`\n3. Data Store / Supabase sesión por wa_id\n4. Google Calendar create event\n5. Notify admin en handoff\n6. No activar en número real hasta evals P0 verdes",
+        "content": "## TODO post-import\n1. Credencial WhatsApp Cloud API (send message)\n2. Nodo LLM con system de `delivery/playbook-prompts.md`\n3. Data Store / Supabase sesión por wa_id\n4. Google Calendar create event\n5. Notify admin en handoff\n6. No activar en número real hasta evals P0 verdes",
         "height": 320,
         "width": 360
       },

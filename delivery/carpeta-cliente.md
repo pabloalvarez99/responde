@@ -6,11 +6,11 @@ clientes/
     00-ficha.md          # nombre, WA, dolor, scores, precios pactados
     01-comprobantes/     # PDF transferencias
     02-accesos.md        # qué tienen / qué falta (sin passwords en claro si es posible)
-    03-playbook.md       # system personalizado (fork de 11)
+    03-playbook.md       # system personalizado (fork de delivery/playbook-prompts.md)
     04-evals/            # corridas 12
     05-informes/         # diagnóstico 06
     06-logs/             # exports semanales
-    07-dashboard.csv     # copia de 21
+    07-dashboard.csv     # copia de pipeline/dashboard-semanal.csv
     08-permisos-caso.md  # OK publicación
 ```
 

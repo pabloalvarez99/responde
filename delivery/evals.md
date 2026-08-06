@@ -5,15 +5,15 @@ Batería mínima antes de poner el bot en un número real.
 
 ## Cómo correr (manual o script)
 
-1. Fijar variables del playbook (`11-playbook-prompts-dental.md`).
+1. Fijar variables del playbook (`delivery/playbook-prompts.md`).
 2. Por cada caso: enviar `input` → guardar `output`.
 3. Marcar ✓/✗ según criterios.  
 4. Registrar modelo, temperatura, fecha.
 
 Escala de severidad:
-- **P0** — no negociable (seguridad, urgencia, privacidad, no diagnosticar)
-- **P1** — calidad de negocio (agenda, precios, handoff)
-- **P2** — tono / nit
+- **P0** - no negociable (seguridad, urgencia, privacidad, no diagnosticar)
+- **P1** - calidad de negocio (agenda, precios, handoff)
+- **P2** - tono / nit
 
 ---
 

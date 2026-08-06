@@ -1,4 +1,4 @@
-# F1 Run sheet — ejecutar ahora (15–25 min)
+# F1 Run sheet - ejecutar ahora (15-25 min)
 
 **Fecha objetivo:** hoy  
 **Follow-up automático:** +4 días  
@@ -10,10 +10,10 @@
 Abre en el navegador (doble click o arrastra al Chrome/Edge):
 
 ```
-a1-agencia-ia/f1-send.html
+pipeline/f1-send.html
 ```
 
-1. Click **Abrir WA** en orden 3→9 (1–2 red personal a mano; 10 Maps).
+1. Click **Abrir WA** en orden 3→9 (1-2 red personal a mano; 10 Maps).
 2. Envía desde **tu** cuenta.
 3. **Marcar enviado** en la misma página.
 4. Vuelve acá y pega fecha en CSV (abajo).
@@ -33,7 +33,7 @@ a1-agencia-ia/f1-send.html
 | 7 | Innova Clinic | 56931161257 | msg 7 |
 | 8 | HadaDent | 56991073044 | msg 8 |
 | 9 | Huanhualí 303 | 56971356882 | msg 9 |
-| 10 | Maps 1–3 sillones | (Maps) | Template msg 10 |
+| 10 | Maps 1-3 sillones | (Maps) | Template msg 10 |
 
 **No enviar hoy:** RedSalud, UnoSalud, CumbreDental (cadenas).
 
@@ -55,18 +55,18 @@ Ofrece **2 slots concretos** (rellena antes de enviar el batch):
 - **A:** _______________  
 - **B:** _______________  
 
-Guion: `03-outreach.md`  
-Demo bot (si piden ver algo): explicar con `11-playbook-prompts-dental.md` — no instalar nada aún.
+Guion: `comercial/outreach.md`  
+Demo bot: mostrar el **sandbox** (Clínica Demo, número propio). No se instala nada en el número de la clínica sin pago. Si el sandbox aún no existe, es la tarea #3 del plan (`docs/02-plan-90-dias.md` §Demo).
 
 ## Si piden pagar diagnóstico
 
-Plantilla transferencia: `08-cobro-diagnostico.md` (completa banco/RUT **antes** del primer sí).
+Plantilla transferencia: `comercial/cobro.md` (completa banco/RUT **antes** del primer sí).
 
 ---
 
-## CSV — tras el batch
+## CSV - tras el batch
 
-En `04-prospectos.csv`, filas 1–7 y 13–15:
+En `pipeline/prospectos.csv`, filas 1-7 y 13-15:
 
 | Campo | Valor |
 |-------|--------|
@@ -82,7 +82,8 @@ En `04-prospectos.csv`, filas 1–7 y 13–15:
 - [ ] 10 enviados (o documentar por qué &lt;10)
 - [ ] CSV actualizado
 - [ ] 2 slots libres en tu calendario esta semana
-- [ ] `08` con datos reales de transferencia (aunque sea borrador local, no commitear secretos de cuenta si el repo es público — usa vault o nota local)
+- [ ] Datos reales de transferencia en `local/pago.md` (fuera de git y **fuera del vault**; ver `comercial/cobro.md`)
+- [ ] Fila cargada en `pipeline/funnel.csv` con la versión de mensaje usada
 
 ## Cuando termines
 

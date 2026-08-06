@@ -1,4 +1,4 @@
-# Bios y contenido listo — Responde
+# Bios y contenido listo - Responde
 
 Copiar-pegar. Ajustar foto: clínica/WA abstract, no stock “robot”.
 
@@ -12,14 +12,14 @@ Que no se te escape el paciente de las 21:40
 Diagnóstico $99k → responde-dental.pages.dev
 ```
 
-## Bio LinkedIn (About — corto)
+## Bio LinkedIn (About - corto)
 
 ```
 Ayudo a clínicas dentales en Coquimbo y La Serena a no perder pacientes por WhatsApp.
 
-Implemento agentes de IA que responden, califican y agendan (con handoff a tu equipo), medidos en citas — no en “likes al bot”.
+Implemento agentes de IA que responden, califican y agendan (con handoff a tu equipo), medidos en citas - no en “likes al bot”.
 
-Empiezo con un diagnóstico express de $99.000 en 5–7 días: mapa del flujo actual, fugas estimadas y precio fijo de implementación.
+Empiezo con un diagnóstico express de $99.000 en 5-7 días: mapa del flujo actual, fugas estimadas y precio fijo de implementación.
 
 Antes: desarrollo de software. Ahora: que la recepción digital de la clínica funcione de noche.
 
@@ -35,7 +35,7 @@ Responde · IA + agenda WhatsApp para clínicas dentales (Coquimbo / La Serena)
 
 ---
 
-## Post 1 — Problema (IG/LinkedIn)
+## Post 1 - Problema (IG/LinkedIn)
 
 ```
 El paciente escribe a las 21:40.
@@ -53,7 +53,7 @@ diagnóstico de fugas por WhatsApp ($99.000) y, si tiene sentido, un agente que 
 Link en bio / responde-dental.pages.dev
 ```
 
-## Post 2 — Cómo funciona (sin humo)
+## Post 2 - Cómo funciona (sin humo)
 
 ```
 No vendo “un ChatGPT para tu clínica”.
@@ -70,11 +70,11 @@ Se mide en citas del bot, no en mensajes bonitos.
 Si quieres el mapa de tu WhatsApp actual: diagnóstico express.
 ```
 
-## Post 3 — Oferta clara
+## Post 3 - Oferta clara
 
 ```
-Diagnóstico express — $99.000
-5–7 días hábiles
+Diagnóstico express - $99.000
+5-7 días hábiles
 • Mapa de tu WhatsApp
 • Cuántas citas se te escapan (rango)
 • 3 prioridades + precio fijo de bot
@@ -85,12 +85,12 @@ Clínicas Coquimbo / La Serena.
 WA +56 9 9364 9604
 ```
 
-## Post 4 — Objeción “ya tenemos secretaria”
+## Post 4 - Objeción “ya tenemos secretaria”
 
 ```
 “Ya tenemos quien responde el WhatsApp.”
 
-Perfecto — el bot no la reemplaza.
+Perfecto - el bot no la reemplaza.
 Le quita la madrugada, el domingo y el “¿cuánto sale una limpieza?” por 15ª vez.
 
 Humanos para lo clínico y lo delicado.
@@ -104,7 +104,7 @@ Si tu equipo ya va justos en el día, tiene más sentido todavía.
 1. Poll: “¿Quién responde el WA de noche?” Dueña / Recepción / Nadie  
 2. Screenshot fake (blur) de mensaje 22:17 sin respuesta  
 3. Precio $99k en una tarjeta limpia  
-4. Mapa Coquimbo–Serena “trabajo acá”  
+4. Mapa Coquimbo-Serena “trabajo acá”  
 5. CTA: “Escríbeme DIAGNÓSTICO”
 
 ---

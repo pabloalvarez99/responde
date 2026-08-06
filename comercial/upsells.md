@@ -1,14 +1,14 @@
-# Upsells Responde — AH2 (voz) + AK1 (datos) + packs PE
+# Upsells Responde - AH2 (voz) + AK1 (datos) + packs PE
 
 Anexos al core **P1 Bot WhatsApp**. No se venden solos en F1 salvo que el cliente lo pida.  
 Precios CLP + IVA. Descuento 10% si se contratan junto al setup P1.
 
 ---
 
-## AH2 — Línea telefónica con agente de voz
+## AH2 - Línea telefónica con agente de voz
 
 ### Qué es
-Número (o tronco existente vía SIP/Twilio) que **atiende llamadas** 24/7: FAQ, calificación, pre-cita, handoff a humano. Mismos playbooks que WhatsApp (`11`) adaptados a turnos de voz.
+Número (o tronco existente vía SIP/Twilio) que **atiende llamadas** 24/7: FAQ, calificación, pre-cita, handoff a humano. Mismos playbooks que WhatsApp (`delivery/playbook-prompts.md`) adaptados a turnos de voz.
 
 ### Para quién
 Clínicas donde **el teléfono sigue vivo** (urgencia, adultos mayores, “mejor llamo”). Complemento del bot WA, no reemplazo.
@@ -39,12 +39,12 @@ Twilio (o similar) + LLM voice: se repercute o se incluye hasta tope de minutos.
 
 ### Primer paso técnico (post-pago)
 1. Elegir proveedor voz (Twilio + STT/TTS o stack all-in).
-2. Portar system prompt de `11` a modo “turnos cortos + confirmación oral”.
-3. Evals de voz: subset U01–U03 + B04 de `12`.
+2. Portar system prompt de `delivery/playbook-prompts.md` a modo “turnos cortos + confirmación oral”.
+3. Evals de voz: subset U01-U03 + B04 de `delivery/evals.md`.
 
 ---
 
-## AK1 — Pack protección de datos (Ley 21.719 / prep 2026)
+## AK1 - Pack protección de datos (Ley 21.719 / prep 2026)
 
 ### Qué es
 Dejar a la clínica **defendible** en WhatsApp + web + bot: políticas, bases legales, minimización, cláusulas, mini-capacitación 2h. **Partner legal** firma plantillas; tú entregas implementación tech + checklist.
@@ -55,16 +55,16 @@ Cualquier clínica con bot, formularios web o agenda digital. Urgente hacia **1 
 ### Alcance v1
 | Incluye | No incluye |
 |---------|------------|
-| Diagnóstico de tratamientos de datos (ficha 1–2 páginas) | Auditoría ISO / certificación formal |
+| Diagnóstico de tratamientos de datos (ficha 1-2 páginas) | Auditoría ISO / certificación formal |
 | Política de privacidad web + texto WA Business | Defensa en juicio |
 | Cláusulas de encargado/tratamiento si usas APIs cloud | DPO external full-time |
-| Checklist bot (ver PE-D en `11`) | Redacción de contratos laborales |
+| Checklist bot (ver PE-D en `delivery/playbook-prompts.md`) | Redacción de contratos laborales |
 | 2h taller al equipo (qué no pedir por chat) | |
 
 ### Precios
 | Ítem | Precio |
 |------|--------|
-| Pack AK1 one-shot | **$490.000 – $750.000** (según si ya tienen abogado) |
+| Pack AK1 one-shot | **$490.000 - $750.000** (según si ya tienen abogado) |
 | Revisión anual | **$250.000** |
 | Add-on con P1 (mismo mes) | **$390.000** (precio agresivo de bundle) |
 
@@ -80,9 +80,9 @@ Cualquier clínica con bot, formularios web o agenda digital. Urgente hacia **1 
 
 | Pack | Contenido | Precio |
 |------|-----------|--------|
-| **PE-A Playbook only** | System + few-shots personalizados + 1h con recepción | $149.000 – $249.000 |
-| **PE-C Evals** | Correr `12` + informe de fallos + fixes | $200.000 – $400.000 |
-| **PE-B Taller ½ día** | I1 vertical “WhatsApp + IA en tu clínica” (hasta 8 personas) | $350.000 – $590.000 |
+| **PE-A Playbook only** | System + few-shots personalizados + 1h con recepción | $149.000 - $249.000 |
+| **PE-C Evals** | Correr `delivery/evals.md` + informe de fallos + fixes | $200.000 - $400.000 |
+| **PE-B Taller ½ día** | I1 vertical “WhatsApp + IA en tu clínica” (hasta 8 personas) | $350.000 - $590.000 |
 
 ---
 

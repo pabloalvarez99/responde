@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>ROI — Responde Dental</title>
+  <title>ROI - Responde Dental</title>
   <style>
     body { font-family: system-ui, sans-serif; max-width: 420px; margin: 1.5rem auto; padding: 0 1rem; color: #0f172a; }
     label { display: block; font-size: .8rem; color: #64748b; margin-top: .75rem; }
@@ -18,7 +18,7 @@
   <h1>Valor en juego (entrevista)</h1>
   <label>Msgs con intención de cita / semana (noche o sin resp.) M</label>
   <input type="number" id="m" value="20" min="0" />
-  <label>% que se pierde hoy P (0–100)</label>
+  <label>% que se pierde hoy P (0-100)</label>
   <input type="number" id="p" value="25" min="0" max="100" />
   <label>% que el bot recuperaría R (conservador)</label>
   <input type="number" id="r" value="40" min="0" max="100" />
@@ -26,7 +26,7 @@
   <input type="number" id="t" value="80000" min="0" step="1000" />
 
   <div class="out" id="out"></div>
-  <p class="muted">Rangos para el informe — no promesa contractual. Método: 24-calc-roi.md · Setup ref. $990k · Retainer $199k</p>
+  <p class="muted">Rangos para el informe - no promesa contractual. Método: comercial/calc-roi.md · Setup ref. $990k · Retainer $199k</p>
   <script>
     const $ = id => document.getElementById(id);
     function fmt(n) { return Math.round(n).toLocaleString('es-CL'); }
@@ -42,7 +42,7 @@
         <div>Recuperables/sem ≈ <strong>${recSem.toFixed(1)}</strong></div>
         <div>Citas/mes ≈ <strong>${citasMes.toFixed(1)}</strong></div>
         <div>Ingreso/mes brutos ≈ <strong>$${fmt(ingMes)}</strong></div>
-        <div>Payback setup $990k ≈ <strong>${payback === Infinity ? '—' : payback.toFixed(1) + ' meses'}</strong></div>
+        <div>Payback setup $990k ≈ <strong>${payback === Infinity ? '-' : payback.toFixed(1) + ' meses'}</strong></div>
         <div style="margin-top:.6rem;opacity:.85">1 cita/mes a $${fmt(T)} ya cubre ~${T>=199000?'retainer+':'parte del '}retainer $199k</div>
       `;
     }

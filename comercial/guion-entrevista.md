@@ -1,9 +1,9 @@
-# Cheat sheet — entrevista 15 min (móvil)
+# Cheat sheet - entrevista 15 min (móvil)
 
-Abrir en el teléfono al entrar a la call. Detalle largo: `03-outreach.md`.
+Abrir en el teléfono al entrar a la call. Detalle largo: `comercial/outreach.md`.
 
 ## Apertura (30 s)
-“Gracias. Mapeo cómo dentales de la zona usan WhatsApp; al final te dejo 1–2 ideas útiles aunque no sigamos.”
+“Gracias. Mapeo cómo dentales de la zona usan WhatsApp; al final te dejo 1-2 ideas útiles aunque no sigamos.”
 
 ## Preguntas (tick mental)
 1. ¿Quién responde el WA?  
@@ -17,9 +17,9 @@ Abrir en el teléfono al entrar a la call. Detalle largo: `03-outreach.md`.
 9. ¿No-show %?  
 10. ¿Ya probaron IA/automatizar?  
 11. ¿Quién decide comprar?  
-12. ¿Rango mensual razonable si recupera 5–10 citas?
+12. ¿Rango mensual razonable si recupera 5-10 citas?
 
-## Señales de dolor fuerte (score 4–5)
+## Señales de dolor fuerte (score 4-5)
 - Noche sin respuesta y lo saben  
 - Dueño responde en el sillón  
 - “Se nos van a la de al lado”  
@@ -28,8 +28,8 @@ Abrir en el teléfono al entrar a la call. Detalle largo: `03-outreach.md`.
 → Ofrecer diagnóstico $99k **en la misma call**.
 
 ## Cierre diagnóstico
-“Puedo hacer en 5–7 días un mapa con fugas y precio fijo de bot. $99.000; se descuenta del setup si avanzan en 30 días. ¿Les acomoda?”  
-Si sí → SOW `15` + pago `08`.
+“Puedo hacer en 5-7 días un mapa con fugas y precio fijo de bot. $99.000; se descuenta del setup si avanzan en 30 días. ¿Les acomoda?”  
+Si sí → SOW `comercial/sow-diagnostico.md` + pago `comercial/cobro.md`.
 
 ## No hacer
 - Pitch de $990k antes de entender flujo  
@@ -38,4 +38,4 @@ Si sí → SOW `15` + pago `08`.
 
 ## Si piden “¿cómo funciona el bot?”
 Una frase: “Responde FAQ, califica, ofrece hora o pre-cita y te pasa lo complejo a ti; lo medimos con citas del bot.”  
-Demo verbal playbook `11`; no instalar aún.
+Demo verbal playbook `delivery/playbook-prompts.md`; no instalar aún.

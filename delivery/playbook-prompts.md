@@ -1,8 +1,8 @@
-# Playbook prompts — recepcionista dental (PE-A)
+# Playbook prompts - recepcionista dental (PE-A)
 
 **Producto:** system prompts + few-shots en español chileno para bot WhatsApp (Paquete 1).  
 **Uso:** copiar a n8n/Make/API; personalizar `{{CLINICA}}`, horarios, precios orientativos y reglas de agenda.  
-**No usar en prod** sin evals (`12-evals-dental-v1.md`) ni reglas de datos (`PE-D` / AK1 light abajo).
+**No usar en prod** sin evals (`delivery/evals.md`) ni reglas de datos (`PE-D` / AK1 light abajo).
 
 Variables a rellenar por clínica:
 
@@ -11,7 +11,7 @@ Variables a rellenar por clínica:
 | `{{CLINICA}}` | Clínica Ejemplo |
 | `{{COMUNA}}` | Coquimbo |
 | `{{DIR}}` | Av. Ejemplo 123 |
-| `{{HORARIO}}` | Lun–Vie 9:00–19:00; Sáb 9:00–13:00 |
+| `{{HORARIO}}` | Lun-Vie 9:00-19:00; Sáb 9:00-13:00 |
 | `{{WA_HUMANO}}` | +56 9 … (handoff) |
 | `{{URGENCIA_MSG}}` | Si es dolor fuerte / trauma / sangrado, acuda a urgencia o llame… |
 | `{{PRECIO_CTRL}}` | Control / evaluación desde $XX.XXX (referencial) |
@@ -19,7 +19,7 @@ Variables a rellenar por clínica:
 
 ---
 
-## 1. System prompt — núcleo
+## 1. System prompt - núcleo
 
 ```
 Eres la asistente virtual de WhatsApp de {{CLINICA}} ({{COMUNA}}).
@@ -59,7 +59,7 @@ Estados lógicos: `saludo → motivo → nuevo_o_antiguo → preferencia_horario
 1. Motivo (control, limpieza, dolor, cotización implante/orto, otro)
 2. ¿Paciente nuevo o ya se atienden aquí?
 3. ¿Prefiere mañana, tarde o sábado?
-4. Ofrecer 1–2 slots o pedir 2 opciones de día
+4. Ofrecer 1-2 slots o pedir 2 opciones de día
 
 **Mensaje plantilla post-motivo:**
 
@@ -164,7 +164,7 @@ Gracias, aquí solo atendemos consultas de la clínica dental. Si necesitas hora
 ```
 Quedó pre-agendado / agendado:
 • Martes 10:00
-• {{CLINICA}} — {{DIR}}
+• {{CLINICA}} - {{DIR}}
 • A nombre de: (confirma tu nombre completo)
 
 Te escribo un recordatorio antes. Si algo cambia, avísanos por este mismo chat.
@@ -221,14 +221,14 @@ Borrador:
 | Entregable | Dónde cobra |
 |------------|-------------|
 | Este playbook base + personalización 1 clínica | Incluido en setup P1 $990k |
-| Pack “solo prompts + capacitacion recepción” sin bot | $149–249k one-shot (si no quieren API) |
-| Evals + hardering post-piloto | Incluido 1ª mes retainer; extra $200–400k a terceros |
+| Pack “solo prompts + capacitacion recepción” sin bot | $149-249k one-shot (si no quieren API) |
+| Evals + hardering post-piloto | Incluido 1ª mes retainer; extra $200-400k a terceros |
 
-**No publicar este archivo como producto genérico gratis** — es IP de Responde / A1.
+**No publicar este archivo como producto genérico gratis** - es IP de Responde / A1.
 
 ---
 
 ## 8. Siguiente archivo
 
-- Evals: `12-evals-dental-v1.md`
-- Outreach humano: `10-mensajes-listos.md` (enviar YA; el bot espera diagnóstico pagado)
+- Evals: `delivery/evals.md`
+- Outreach humano: `pipeline/mensajes-listos.md` (enviar YA; el bot espera diagnóstico pagado)

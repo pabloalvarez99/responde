@@ -1,4 +1,4 @@
-# One-pager — Responde (copiar a PDF / LinkedIn / IG)
+# One-pager - Responde (copiar a PDF / LinkedIn / IG)
 
 ---
 
@@ -8,7 +8,7 @@
 
 ## Subheadline
 
-Implementamos un agente de IA que responde, califica y agenda citas por WhatsApp — incluso de noche y el domingo — con handoff a tu equipo cuando hace falta. Trabajo con clínicas de la Cuarta Región.
+Implementamos un agente de IA que responde, califica y agenda citas por WhatsApp - incluso de noche y el domingo - con handoff a tu equipo cuando hace falta. Trabajo con clínicas de la Cuarta Región.
 
 ## El problema (3 líneas)
 
@@ -32,7 +32,7 @@ Sin cambiar tu software de gestión el día 1.
 
 | Paso | Qué | Precio |
 |------|-----|--------|
-| 1 | **Diagnóstico express** (5–7 días): cuántos leads pierdes y qué automatizar primero | $99.000 |
+| 1 | **Diagnóstico express** (5-7 días): cuántos leads pierdes y qué automatizar primero | $99.000 |
 | 2 | **Bot de agenda WhatsApp** (setup + mantención) | $990.000 + $199.000/mes |
 | 3 | Medimos **citas agendadas por el bot** y renovamos solo si aporta |
 
@@ -75,11 +75,11 @@ Implemento agentes de IA que:
 → proponen hora en tu agenda
 → te pasan el chat cuando hace falta
 
-Empiezo con un diagnóstico de $99.000 (5–7 días)
+Empiezo con un diagnóstico de $99.000 (5-7 días)
 y te muestro cuántas citas se te están escapando.
 
 Comenta "DENTAL" o escríbeme por DM.
-(Trabajo local — Cuarta Región.)
+(Trabajo local - Cuarta Región.)
 ```
 
 ## Bio LinkedIn / IG (1 línea)
@@ -91,5 +91,5 @@ Clínicas dentales Coquimbo/La Serena: que no se pierdan pacientes por WhatsApp 
 ## Asunto de correo frío (si aplica)
 
 ```
-Asunto: pacientes que escriben de noche — [Nombre Clínica] Coquimbo/Serena
+Asunto: pacientes que escriben de noche - [Nombre Clínica] Coquimbo/Serena
 ```

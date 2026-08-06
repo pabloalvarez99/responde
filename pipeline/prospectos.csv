@@ -9,21 +9,21 @@ id,nombre_clinica,comuna,ciudad,contacto_nombre,rol,whatsapp,instagram,web,fuent
 8,Centro Dental El Llano,Coquimbo,Coquimbo,,,,"","",Facebook,Tel fijo +56 51 269 0780,pendiente,,,,,,contacto@llanodental.cl,Buscar WA o llamar pedir admin
 9,RedSalud Coquimbo Dental,Coquimbo,Coquimbo,,,,,"","https://www.redsalud.cl/",cadena,Corporativo,pendiente,,,,,,Baja prioridad F1,Skip F1
 10,UnoSalud La Serena Centro,La Serena,Coquimbo,,,,,"","https://www.unosalud.cl/clinicas/la-serena-centro/",cadena,Call center,pendiente,,,,,,Av Balmaceda 555,Skip F1
-11,Ortho Dental,La Serena,Coquimbo,,,,,"","https://orthodental.cl/",web,Agenda WA (verificar número en sitio),pendiente,,,,,,Web 403 a veces — abrir en browser,Sacar WA del sitio
+11,Ortho Dental,La Serena,Coquimbo,,,,,"","https://orthodental.cl/",web,Agenda WA (verificar número en sitio),pendiente,,,,,,Web 403 a veces - abrir en browser,Sacar WA del sitio
 12,CumbreDental La Serena,La Serena,Coquimbo,,,,,"","https://www.cumbredental.cl/",cadena,Multi-sede,pendiente,,,,,,Baja F1,Skip
 13,Red personal dentista Coquimbo,Coquimbo,Coquimbo,,,,,"",red personal,Warm,pendiente,,,,,,PRIORIDAD,Msg 1
 14,Red personal / referido Serena,La Serena,Coquimbo,,,,,"",red personal,Warm,pendiente,,,,,,PRIORIDAD,Msg 2
-15,Maps — 1 sillón Coquimbo centro,Coquimbo,Coquimbo,,,,,"",Maps,Sweet spot,pendiente,,,,,,,Msg 10 + Maps
-16,Maps — consultorio Guayacán,Coquimbo,Coquimbo,,,,,"",Maps,,pendiente,,,,,,,Maps
-17,Maps — Tierras Blancas / San Juan,Coquimbo,Coquimbo,,,,,"",Maps,,pendiente,,,,,,,Maps
-18,Maps — La Cantera,Coquimbo,Coquimbo,,,,,"",Maps,,pendiente,,,,,,,Maps
-19,Maps — La Serena centro (Prat/Balmaceda),La Serena,Coquimbo,,,,,"",Maps,Alta densidad,pendiente,,,,,,,Maps barrer
-20,Maps — Las Compañías,La Serena,Coquimbo,,,,,"",Maps,,pendiente,,,,,,,Maps
-21,Maps — Av del Mar / Faro,La Serena,Coquimbo,,,,,"",Maps,,pendiente,,,,,,,Maps
-22,Maps — La Florida Serena,La Serena,Coquimbo,,,,,"",Maps,,pendiente,,,,,,,Maps
-23,Maps — ortodoncia boutique Serena,La Serena,Coquimbo,,,,,"",Maps/IG,FAQ precios noche,pendiente,,,,,,,Maps/IG
-24,Maps — implantología ticket alto,La Serena,Coquimbo,,,,,"",Maps/IG,1 lead = alto $,pendiente,,,,,,,Maps/IG
-25,Maps — odontopediatría,Coquimbo,Coquimbo,,,,,"",Maps,Padres fuera de horario,pendiente,,,,,,,Maps
+15,Maps - 1 sillón Coquimbo centro,Coquimbo,Coquimbo,,,,,"",Maps,Sweet spot,pendiente,,,,,,,Msg 10 + Maps
+16,Maps - consultorio Guayacán,Coquimbo,Coquimbo,,,,,"",Maps,,pendiente,,,,,,,Maps
+17,Maps - Tierras Blancas / San Juan,Coquimbo,Coquimbo,,,,,"",Maps,,pendiente,,,,,,,Maps
+18,Maps - La Cantera,Coquimbo,Coquimbo,,,,,"",Maps,,pendiente,,,,,,,Maps
+19,Maps - La Serena centro (Prat/Balmaceda),La Serena,Coquimbo,,,,,"",Maps,Alta densidad,pendiente,,,,,,,Maps barrer
+20,Maps - Las Compañías,La Serena,Coquimbo,,,,,"",Maps,,pendiente,,,,,,,Maps
+21,Maps - Av del Mar / Faro,La Serena,Coquimbo,,,,,"",Maps,,pendiente,,,,,,,Maps
+22,Maps - La Florida Serena,La Serena,Coquimbo,,,,,"",Maps,,pendiente,,,,,,,Maps
+23,Maps - ortodoncia boutique Serena,La Serena,Coquimbo,,,,,"",Maps/IG,FAQ precios noche,pendiente,,,,,,,Maps/IG
+24,Maps - implantología ticket alto,La Serena,Coquimbo,,,,,"",Maps/IG,1 lead = alto $,pendiente,,,,,,,Maps/IG
+25,Maps - odontopediatría,Coquimbo,Coquimbo,,,,,"",Maps,Padres fuera de horario,pendiente,,,,,,,Maps
 26,Colegio Cirujano Dentistas región Coquimbo,Coquimbo,Coquimbo,,,,,"",gremio,Multiprospecto,pendiente,,,,,,,Pedir charla o lista
 27,Dental Ovalle (reserva),Ovalle,Coquimbo,,,,,"",Maps,Fase 1b,pendiente,,,,,,Solo si <5 conv en 2 sem,Esperar
 28,Consultorio particular 2-4 sillones Peñuelas,Coquimbo,Coquimbo,,,,,"",Maps,Cerca Vitalité,pendiente,,,,,,,Maps
@@ -76,7 +76,7 @@ id,nombre_clinica,comuna,ciudad,contacto_nombre,rol,whatsapp,instagram,web,fuent
 75,Zenclinic Dental Clinic,Lo Barnechea,Santiago,,,+56 9 3315 1853,,http://www.zenclinic.cl/,Google Maps,No responden WhatsApp fuera de horario,pendiente,,,,,no,"Av. La Dehesa 440, Ofi 303, 7690491 Lo Barnechea",Contactar msg research (no pitch)
 76,Alpes Dental Alto Las Condes,Las Condes,Santiago,,,,,,Google Maps,No responden WhatsApp fuera de horario,pendiente,,,,,no,"Av. Las Condes 9160, Loc 12, 7591210 Las Condes",Contactar msg research (no pitch)
 77,Clinica Odontologica Alto Dental S A,Las Condes,Santiago,,,,,http://www.altodental.cl/,Google Maps,No responden WhatsApp fuera de horario,pendiente,,,,,no,"Av. Apoquindo 3990, 7550112 Santiago, Las Condes",Contactar msg research (no pitch)
-78,Clínica Dental Uno Salud,Peñalolén,Santiago,,,+56 600 707 1010,,https://www.unosalud.cl/clinicas/penalolen/,Google Maps,Cadena — baja prioridad F1,pendiente,,,,,no,"Av. Consistorial 2701, 7940624 Peñalolén | cadena",Skip F1 o cola
-79,Centro Médico y Dental RedSalud Ñuñoa,Ñuñoa,Santiago,,,,,https://www.redsalud.cl/sucursales/redsalud-nunoa,Google Maps,Cadena — baja prioridad F1,pendiente,,,,,no,"Av. Irarrázaval 2305, 7750059 Santiago, Ñuñoa | cadena",Skip F1 o cola
-80,Clínica Dental RedSalud La Reina,La Reina,Santiago,,,,,https://www.redsalud.cl/sucursales/redsalud-la-reina,Google Maps,Cadena — baja prioridad F1,pendiente,,,,,no,"Carlos Ossandón 1301, La Reina | cadena",Skip F1 o cola
-81,Clínica Dental RedSalud Peñalolén,Peñalolén,Santiago,,,,,https://www.redsalud.cl/nuestra-red/clinicas-dentales,Google Maps,Cadena — baja prioridad F1,pendiente,,,,,no,"Av. Grecia 8585, 7940077 Peñalolén | cadena",Skip F1 o cola
+78,Clínica Dental Uno Salud,Peñalolén,Santiago,,,+56 600 707 1010,,https://www.unosalud.cl/clinicas/penalolen/,Google Maps,Cadena - baja prioridad F1,pendiente,,,,,no,"Av. Consistorial 2701, 7940624 Peñalolén | cadena",Skip F1 o cola
+79,Centro Médico y Dental RedSalud Ñuñoa,Ñuñoa,Santiago,,,,,https://www.redsalud.cl/sucursales/redsalud-nunoa,Google Maps,Cadena - baja prioridad F1,pendiente,,,,,no,"Av. Irarrázaval 2305, 7750059 Santiago, Ñuñoa | cadena",Skip F1 o cola
+80,Clínica Dental RedSalud La Reina,La Reina,Santiago,,,,,https://www.redsalud.cl/sucursales/redsalud-la-reina,Google Maps,Cadena - baja prioridad F1,pendiente,,,,,no,"Carlos Ossandón 1301, La Reina | cadena",Skip F1 o cola
+81,Clínica Dental RedSalud Peñalolén,Peñalolén,Santiago,,,,,https://www.redsalud.cl/nuestra-red/clinicas-dentales,Google Maps,Cadena - baja prioridad F1,pendiente,,,,,no,"Av. Grecia 8585, 7940077 Peñalolén | cadena",Skip F1 o cola
